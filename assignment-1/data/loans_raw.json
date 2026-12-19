@@ -1,0 +1,122 @@
+[
+  {
+    "_id": "L001",
+    "member_id": "M001",
+    "book_id": "B001",
+    "checkout_date": "2026-09-02",
+    "due_date": "2026-09-16",
+    "return_date": "2026-09-15",
+    "status": "Returned",
+    "fine_inr": 0
+  },
+  {
+    "_id": "L002",
+    "member_id": "M002",
+    "book_id": "B002",
+    "checkout_date": "2026-09-05",
+    "due_date": "2026-09-19",
+    "return_date": "2026-09-22",
+    "status": "Returned",
+    "fine_inr": 30
+  },
+  {
+    "_id": "L002",
+    "member_id": "M002",
+    "book_id": "B002",
+    "checkout_date": "2026-09-05",
+    "due_date": "2026-09-19",
+    "return_date": "2026-09-22",
+    "status": "Returned",
+    "fine_inr": 30
+  },
+  {
+    "_id": "L003",
+    "member_id": "M003",
+    "book_id": "B004",
+    "checkout_date": "2026-09-08",
+    "due_date": "2026-09-22",
+    "return_date": "2026-09-27",
+    "status": "Returned",
+    "fine_inr": "50"
+  },
+  {
+    "_id": "L004",
+    "member_id": "M004",
+    "book_id": "B005",
+    "checkout_date": "2026-09-10",
+    "due_date": null,
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 40
+  },
+  {
+    "_id": "L005",
+    "member_id": "M001",
+    "book_id": "B007",
+    "checkout_date": "2026-09-12",
+    "due_date": "2026-09-26",
+    "return_date": null,
+    "status": "Overdue",
+    "fine_inr": 60
+  },
+  {
+    "_id": "L006",
+    "member_id": "M005",
+    "book_id": "B006",
+    "checkout_date": "2026-09-18",
+    "due_date": "2026-10-02",
+    "return_date": "2026-10-01",
+    "status": "returned",
+    "fine_inr": 0
+  },
+  {
+    "_id": "L007",
+    "member_id": "M002",
+    "book_id": "B008",
+    "checkout_date": "2026-10-01",
+    "due_date": "2026-10-15",
+    "return_date": "2026-10-12",
+    "status": "Returned",
+    "fine_inr": -20
+  },
+  {
+    "_id": "L008",
+    "member_id": "M003",
+    "book_id": "B001",
+    "checkout_date": "15-10-2026",
+    "due_date": "2026-10-29",
+    "return_date": null,
+    "status": "Checked Out",
+    "fine_inr": 0
+  },
+  {
+    "_id": "L009",
+    "member_id": "M004",
+    "book_id": "B003",
+    "checkout_date": "2026-10-18",
+    "due_date": "2026-11-01",
+    "return_date": null,
+    "status": "Checked Out",
+    "fine_inr": 0
+  },
+  {
+    "_id": "L010",
+    "member_id": "M005",
+    "book_id": "B002",
+    "checkout_date": "2026-10-20",
+    "due_date": "2026-11-03",
+    "return_date": null,
+    "status": "Checked Out",
+    "fine_inr": 0
+  },
+  {
+    "_id": "L011",
+    "member_id": "M999",
+    "book_id": "B004",
+    "checkout_date": "2026-10-22",
+    "due_date": "2026-11-05",
+    "return_date": null,
+    "status": "Checked Out",
+    "fine_inr": 0
+  }
+]

@@ -1,0 +1,22 @@
+--- Query 2: Available Technology books (newest first) ---
+[
+  { _id: "B002", title: "MongoDB: The Definitive Guide", published_year: 2019, inventory: { available_copies: 1 } },
+  { _id: "B001", title: "Designing Data-Intensive Applications", published_year: 2017, inventory: { available_copies: 2 } }
+]
+(Note: "Clean Code" (B007) is excluded because available_copies is 0.)
+
+--- Query 3: Active (unreturned) loan count ---
+5
+(Breakdown: 3 "Checked Out" [L008, L009, L010] + 2 "Overdue" [L004, L005] = 5.)
+
+--- Query 4: Members in Gurugram ---
+[
+  { _id: "M001", full_name: "Aarav Mehta", membership_tier: "Premium" },
+  { _id: "M004", full_name: "Priya Nair", membership_tier: "Student" }
+]
+
+--- Query 5: Overdue loans with member & book details ($lookup) ---
+[
+  { _id: "L005", member_name: "Aarav Mehta", book_title: "Clean Code", due_date: "2026-09-26", fine_inr: 60 },
+  { _id: "L004", member_name: "Priya Nair", book_title: "The Gene: An Intimate History", due_date: "2026-09-24", fine_inr: 40 }
+]

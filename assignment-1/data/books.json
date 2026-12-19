@@ -1,0 +1,108 @@
+[
+  {
+    "_id": "B001",
+    "title": "Designing Data-Intensive Applications",
+    "genre": "Technology",
+    "published_year": 2017,
+    "authors": [
+      "Martin Kleppmann"
+    ],
+    "inventory": {
+      "total_copies": 4,
+      "available_copies": 2
+    }
+  },
+  {
+    "_id": "B002",
+    "title": "MongoDB: The Definitive Guide",
+    "genre": "Technology",
+    "published_year": 2019,
+    "authors": [
+      "Shannon Bradshaw",
+      "Eoin Brazil",
+      "Kristina Chodorow"
+    ],
+    "inventory": {
+      "total_copies": 3,
+      "available_copies": 1
+    }
+  },
+  {
+    "_id": "B003",
+    "title": "A Brief History of Time",
+    "genre": "Science",
+    "published_year": 1988,
+    "authors": [
+      "Stephen Hawking"
+    ],
+    "inventory": {
+      "total_copies": 2,
+      "available_copies": 2
+    }
+  },
+  {
+    "_id": "B004",
+    "title": "Sapiens",
+    "genre": "History",
+    "published_year": 2014,
+    "authors": [
+      "Yuval Noah Harari"
+    ],
+    "inventory": {
+      "total_copies": 5,
+      "available_copies": 3
+    }
+  },
+  {
+    "_id": "B005",
+    "title": "The Gene: An Intimate History",
+    "genre": "Science",
+    "published_year": 2016,
+    "authors": [
+      "Siddhartha Mukherjee"
+    ],
+    "inventory": {
+      "total_copies": 2,
+      "available_copies": 1
+    }
+  },
+  {
+    "_id": "B006",
+    "title": "To Kill a Mockingbird",
+    "genre": "Fiction",
+    "published_year": 1960,
+    "authors": [
+      "Harper Lee"
+    ],
+    "inventory": {
+      "total_copies": 3,
+      "available_copies": 2
+    }
+  },
+  {
+    "_id": "B007",
+    "title": "Clean Code",
+    "genre": "Technology",
+    "published_year": 2008,
+    "authors": [
+      "Robert C. Martin"
+    ],
+    "inventory": {
+      "total_copies": 3,
+      "available_copies": 0
+    }
+  },
+  {
+    "_id": "B008",
+    "title": "1984",
+    "genre": "Fiction",
+    "published_year": 1949,
+    "authors": [
+      "George Orwell"
+    ],
+    "inventory": {
+      "total_copies": 4,
+      "available_copies": 3
+    }
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "_id": "M001",
+    "full_name": "Aarav Mehta",
+    "email": "aarav.mehta@example.com",
+    "membership_tier": "Premium",
+    "joined_date": "2025-02-14",
+    "address": {
+      "city": "Gurugram",
+      "postal_code": "122001"
+    }
+  },
+  {
+    "_id": "M002",
+    "full_name": "Neha Sharma",
+    "email": "neha.sharma@example.com",
+    "membership_tier": "Student",
+    "joined_date": "2025-08-03",
+    "address": {
+      "city": "Delhi",
+      "postal_code": "110016"
+    }
+  },
+  {
+    "_id": "M003",
+    "full_name": "Rohan Verma",
+    "email": "rohan.verma@example.com",
+    "membership_tier": "Standard",
+    "joined_date": "2026-01-19",
+    "address": {
+      "city": "Noida",
+      "postal_code": "201301"
+    }
+  },
+  {
+    "_id": "M004",
+    "full_name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "membership_tier": "Student",
+    "joined_date": "2026-04-11",
+    "address": {
+      "city": "Gurugram",
+      "postal_code": "122002"
+    }
+  },
+  {
+    "_id": "M005",
+    "full_name": "Kabir Singh",
+    "email": "kabir.singh@example.com",
+    "membership_tier": "Premium",
+    "joined_date": "2026-06-25",
+    "address": {
+      "city": "Faridabad",
+      "postal_code": "121001"
+    }
+  }
+]
