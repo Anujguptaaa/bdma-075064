@@ -1,0 +1,23 @@
+--- Reconciliation Check ---
+[
+  { _id: "Delivered", order_count: 10, total_value_inr: 16900 },
+  { _id: "Cancelled", order_count: 2,  total_value_inr: 1700 }
+]
+Total cleaned orders = 10 + 2 = 12
+Total gross order value = 16900 + 1700 = 18600 INR
+
+--- Business Problem 1: Late-Delivery Rate by Zone (SLA = 35 mins) ---
+[
+  { zone: "East",  delivered_orders: 3, late_orders: 3, avg_delivery_mins: 47.67, late_rate_pct: 100 },
+  { zone: "North", delivered_orders: 4, late_orders: 2, avg_delivery_mins: 35,    late_rate_pct: 50 },
+  { zone: "South", delivered_orders: 3, late_orders: 0, avg_delivery_mins: 26.33, late_rate_pct: 0 }
+]
+Reconciliation: delivered_orders sum = 3 + 4 + 3 = 10 | total late_orders = 3 + 2 + 0 = 5 (50.0% overall)
+
+--- Business Problem 2: Revenue & AOV by Category ---
+[
+  { category: "Electronics", delivered_orders: 3, revenue_inr: 10300, aov_inr: 3433.33, revenue_share_pct: 60.95 },
+  { category: "Groceries",   delivered_orders: 5, revenue_inr: 5500,  aov_inr: 1100,    revenue_share_pct: 32.54 },
+  { category: "Beverages",   delivered_orders: 2, revenue_inr: 1100,  aov_inr: 550,     revenue_share_pct: 6.51 }
+]
+Reconciliation: delivered_orders sum = 3 + 5 + 2 = 10 | revenue sum = 10300 + 5500 + 1100 = 16900 INR | share sum = 60.95 + 32.54 + 6.51 = 100.00%
